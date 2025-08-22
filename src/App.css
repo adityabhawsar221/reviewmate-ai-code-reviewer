@@ -1,0 +1,114 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: black;
+  color: white;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* React Select full width */
+.css-b62m3t-container {
+  width: 100%;
+}
+
+/* Normal Button */
+.btnNormal {
+  padding: 10px;
+  background-color: #0496a9;
+  color: #000;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+  min-width: 120px;
+}
+
+.btnNormal:hover {
+  background-color: #05bb11;
+}
+
+/* Markdown Content Styling */
+.markdown-body {
+  padding: 1rem;
+  line-height: 1.6;
+  color: #d1d5db;
+  font-size: 15px;
+}
+
+.markdown-body p {
+  margin: 1rem 0;
+  color: #d1d5db;
+}
+
+.markdown-body p strong {
+  font-size: 18px;
+  color: #fff;
+}
+
+.markdown-body strong {
+  color: #eab308; /* yellow */
+}
+
+.markdown-body ul {
+  list-style-type: disc;
+  padding-left: 1.5rem;
+  margin-top: 1rem;
+  margin-bottom: 1rem;
+}
+
+.markdown-body li {
+  color: #d1d5db;
+  margin: 0.5rem 0;
+}
+
+.markdown-body li strong {
+  color: #fff;
+}
+
+.markdown-body h1,
+.markdown-body h2,
+.markdown-body h3 {
+  color: #22c55e; /* green */
+  font-weight: 600;
+  margin: 1.5rem 0 1rem;
+}
+
+/* Code Block Styling */
+.markdown-body pre {
+  background-color: #121214;
+  padding: 10px;
+  color: #fff;
+  overflow: auto;
+  border-radius: 5px;
+  margin: 1rem 0;
+}
+
+.markdown-body code {
+  font-family: 'Fira Code', monospace;
+  background-color: #1e1e1e;
+  padding: 2px 6px;
+  border-radius: 4px;
+  color: #e0e0e0;
+}
+
+/* Hide scrollbar in code blocks */
+.markdown-body pre::-webkit-scrollbar {
+  display: none;
+}
+
+/* Global Scrollbar Styling */
+::-webkit-scrollbar {
+  width: 5px;
+}
+
+::-webkit-scrollbar-track {
+  background: #030303;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #212121;
+}
